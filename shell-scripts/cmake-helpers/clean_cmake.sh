@@ -177,5 +177,4 @@ echo "Executing clean of ${ProjectNameClr} (via cmake --build --target clean)"
 sis_cmake_build clean
 exit $?
 
-
 # ############################## end of file ############################# #

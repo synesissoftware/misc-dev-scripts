@@ -7,7 +7,7 @@
 #           calling directory
 #
 # Created:  13th February 2019
-# Updated:  14th September 2026
+# Updated:  17th December 2026
 #
 # Copyright (c) Matthew Wilson, 2019-2026
 # All rights reserved
@@ -228,6 +228,5 @@ fi
 # This will operate recursively as long as each subdirectory of $Dir/tests
 # contains an __init__.py file (which may be empty)
 "$PythonCommandPath" -m unittest discover -s "$Dir/tests"
-
 
 # ############################## end of file ############################# #

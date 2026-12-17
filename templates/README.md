@@ -93,5 +93,4 @@ When updating a consumer, cite this repository’s **VERSION** in that project�
 * [**shell-scripts/run_all_unit_tests/README.md**](../shell-scripts/run_all_unit_tests/README.md) — test-runner helpers;
 * Sibling [**misc-config-scripts**](https://github.com/synesissoftware/misc-config-scripts) — **`.gitconfig`** and **`.commonrc`** only (**0.8.2+**);
 
-
 <!-- ########################### end of file ########################### -->

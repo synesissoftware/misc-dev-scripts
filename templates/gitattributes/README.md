@@ -161,5 +161,4 @@ Every template includes:
 * Relying on Linguist alone for build dirs that should be **gitignored** instead;
 * Custom `merge=` drivers (e.g. Rails `schema.rb merge=ours`) that need local git config.
 
-
 <!-- ########################### end of file ########################### -->

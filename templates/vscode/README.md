@@ -168,5 +168,4 @@ Auxiliary language blocks (e.g. `[json]`, `[markdown]`, `[shellscript]`, `[toml]
 * `launch.json` / `tasks.json` (debugging *entry* configs belong there);
 * `rust-analyzer.linkedProjects` and concrete `cargo.features` lists.
 
-
 <!-- ########################### end of file ########################### -->

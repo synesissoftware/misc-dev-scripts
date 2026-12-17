@@ -97,5 +97,4 @@
 * [ ] Optional: sample bootstrap notes for copy-vs-sync adoption;
 * [ ] Distribution / drift control: `SCRIPT_VERSION` header matching **VERSION**; document consumer CHANGES citation convention; optional sync helper; optional `testdata/` CI fixtures;
 
-
 <!-- ########################### end of file ########################### -->

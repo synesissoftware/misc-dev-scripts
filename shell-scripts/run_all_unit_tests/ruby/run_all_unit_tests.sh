@@ -8,7 +8,7 @@
 #           executing each rbenv version
 #
 # Created:  9th June 2011
-# Updated:  19th August 2026
+# Updated:  17th December 2026
 #
 # Copyright (c) Matthew Wilson, 2011-2026
 # All rights reserved
@@ -307,7 +307,6 @@ else
 
   exit $result
 fi
-
 
 # ############################## end of file ############################# #
 

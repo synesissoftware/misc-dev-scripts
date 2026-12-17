@@ -210,5 +210,4 @@ else
   echo "removed $num_dirs_removed directories and $num_files_removed files"
 fi
 
-
 # ############################## end of file ############################# #
