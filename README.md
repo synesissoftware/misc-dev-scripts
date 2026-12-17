@@ -132,5 +132,4 @@ Resources from this project are used in the following projects (case-insensitive
 * **TODO** — see [**TODO.md**](./TODO.md);
 * **License** — BSD-3-Clause; see [**LICENSE**](./LICENSE);
 
-
 <!-- ########################### end of file ########################### -->

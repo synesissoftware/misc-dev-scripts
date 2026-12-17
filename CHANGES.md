@@ -16,6 +16,11 @@
 - [0.1.1 - 11th August 2026](#011---11th-august-2026)
 
 
+## 0.6.3 - 18th December 2026
+
+* "… end of file …";
+
+
 ## 0.6.2 - 20th October 2026
 
 * Added **shell-scripts/cmake-helpers/** gold corpus for Synesis C/C++ libraries (**SisClr** / **`sis_cmake_build`**; contract **CXX-BOILERPLATE-PHASE4.md**), dialect from **Pantheios** on **`dev`** (prior body from **cstring** on **`boilerplate`**);
@@ -147,6 +152,5 @@
 * Established baseline documentation for the existing shell helpers:
   * **shell-scripts/run_all_unit_tests/python/run_all_unit_tests.sh**;
   * **shell-scripts/run_all_unit_tests/ruby/run_all_unit_tests.sh**;
-
 
 <!-- ########################### end of file ########################### -->

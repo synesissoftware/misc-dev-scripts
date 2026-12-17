@@ -1,6 +1,6 @@
 # CMake helper scripts (C/C++) <!-- omit in toc -->
 
-Updated: 20th October 2026
+Updated: 17th December 2026
 
 Gold Bash and native **`cmd.exe`** helpers for Synesis C/C++ libraries.
 Dialect SSOT: **Pantheios** examining host on **`dev`** for discovery /
@@ -58,6 +58,5 @@ in a marked **`# PROJECT-SPECIFIC FLAGS`** block inside that script.
 | **`run_all_performance_tests.cmd`** | Native **`cmd.exe`** |
 | **`run_all_scratch_tests.cmd`** | Native **`cmd.exe`**; never performance |
 | **`run_all_unit_tests.cmd`** | Native **`cmd.exe`**; unit only |
-
 
 <!-- ########################### end of file ########################### -->

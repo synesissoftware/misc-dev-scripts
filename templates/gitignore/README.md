@@ -43,5 +43,4 @@ Prefer the language-specific template that matches the project’s primary langu
 | **rust/** | Rust |
 | **zig/** | Zig |
 
-
 <!-- ########################### end of file ########################### -->
